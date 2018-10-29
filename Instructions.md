@@ -2,7 +2,7 @@
 ```
 adb devices
 ```
-2. If not install ADB
+2. If not, install ADB
 ```
 brew cask install android-platform-tools
 ```
