@@ -29,7 +29,7 @@ The argument basically looks like this:
 ```python
 checkpoint = "checkpoint3"
 ```
-This is the file name of the template image of the checkpoint you selected (located in "./assets/scene/"), extension name should be ".png"
+This is the file name of the template image of the checkpoint you selected (located in "./assets/scene/"), extension name should be ".png" (for details, checkout [Setting Templates](https://github.com/Meowcolm024/FGO-One/wiki/Setting-Templates) page.)
 
 ## Script Mode
 The argument basically looks like this:
