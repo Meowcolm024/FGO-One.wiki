@@ -6,7 +6,8 @@ adb devices
 ```
 choco install adb
 ```
-3. 可能需要安装tesseract（尚未在win上测试过，不清楚QAQ）
+**然后需要将adb添加到环境变量中**  
+3. 安装tesseract（从网上找或者直接用choco）  
 4. 安装必要的Python的libraries
 ```
 pip install opencv-python
